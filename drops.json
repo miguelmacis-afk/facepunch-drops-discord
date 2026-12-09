@@ -1,20 +1,267 @@
 {
-  "last_header_sent": "28/11/2026",
+  "last_header_sent": "9/12/2026",
   "embed": {
-    "title": "Drops on",
+    "title": "Twitch Rivals Team Battle VII",
     "url": "https://twitch.facepunch.com/",
-    "image": "https://files.facepunch.com/lewis/1b2911b109/og-image-2.jpg",
-    "time": "",
-    "time_es": "",
+    "image": "https://files.facepunch.com/lewis/2026/December/TD-Base-Invaders-VII-alt.png",
+    "time": "DECEMBER 9, 2026 AT 7:00 PM UTC — DECEMBER 13, 2026 AT 11:59 PM UTC",
+    "time_es": "diciembre 9, 2026 a las 7:00 PM UTC — diciembre 13, 2026 a las 11:59 PM UTC",
     "time_details": {
-      "start": "Fecha no disponible",
-      "end": "Fecha no disponible",
-      "duration": "N/A",
-      "countdown": "N/A"
+      "start": "9 de diciembre de 2026 a las 20:00 CET",
+      "end": "14 de diciembre de 2026 a las 00:59 CET",
+      "duration": "4 días y 4 horas",
+      "countdown": "Faltan 0 días, 13 horas y 57 minutos"
     }
   },
   "twitch": {
-    "drops": []
+    "drops": [
+      {
+        "id": "https://files.facepunch.com/lewis/2026/December/wood-box.jpg",
+        "name": "RUSTORIA SULFUR BOX",
+        "time": "1 HOUR",
+        "img": "https://files.facepunch.com/lewis/2026/December/wood-box.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "RUSTORIA SULFUR BOX",
+        "time_es": "1 hora",
+        "type_es": "General"
+      },
+      {
+        "id": "https://files.facepunch.com/lewis/2026/December/hatch.jpg",
+        "name": "RUSTORIA LADDER HATCH",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/hatch.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "RUSTORIA LADDER HATCH",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://files.facepunch.com/lewis/2026/December/rug.jpg",
+        "name": "TWITCH RIVALS RUG",
+        "time": "3 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/rug.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "TWITCH RIVALS RUG",
+        "time_es": "3 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://files.facepunch.com/lewis/2026/December/python-2.jpg",
+        "name": "TWITCH RIVALS PYTHON",
+        "time": "4 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/python-2.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "TWITCH RIVALS PYTHON",
+        "time_es": "4 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/TwitchRivals",
+        "name": "TWITCH RIVALS BROADCAST MP5",
+        "time": "1 HOUR",
+        "img": "https://files.facepunch.com/lewis/2026/December/mp5.jpg",
+        "profile_image": "https://static-cdn.jtvnw.net/jtv_user_pictures/393ba325-486c-40f9-ba97-eeba5b5746c6-profile_image-300x300.jpeg",
+        "streamers": [
+          {
+            "name": "TWITCHRIVALS",
+            "url": "https://www.twitch.tv/TwitchRivals",
+            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/393ba325-486c-40f9-ba97-eeba5b5746c6-profile_image-300x300.jpeg"
+          }
+        ],
+        "type": "Exclusivo",
+        "name_es": "TWITCH RIVALS BROADCAST MP5",
+        "time_es": "1 hora",
+        "type_es": "Exclusivo"
+      },
+      {
+        "id": "https://www.twitch.tv/AdaM_zZ__",
+        "name": "TEAM ALEXDIECI",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/AdaM_zZ__",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM ALEXDIECI",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/JohnHawx",
+        "name": "TEAM GEVAD1CH",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/JohnHawx",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM GEVAD1CH",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/qaixx",
+        "name": "TEAM OILRATS",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/locker.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/qaixx",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/locker.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM OILRATS",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/ElMamene",
+        "name": "TEAM ELMAMENE",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/backpack.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/ElMamene",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/backpack.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM ELMAMENE",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/winnie",
+        "name": "TEAM PICCO",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/winnie",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM PICCO",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/deathwingua",
+        "name": "TEAM HJUNE",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/turret.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/deathwingua",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/turret.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM HJUNE",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/Chap",
+        "name": "TEAM SPINKY_R",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/Chap",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM SPINKY_R",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/gustavocsgoyt",
+        "name": "TEAM S3KOX",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/python-1.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/gustavocsgoyt",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/python-1.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM S3KOX",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/floquinhoxd",
+        "name": "TEAM JUNIN",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/sap.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/floquinhoxd",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/sap.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM JUNIN",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "https://www.twitch.tv/FunkerLive",
+        "name": "TEAM MYKO",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
+        "streamers": [
+          {
+            "name": "Streamer",
+            "url": "https://www.twitch.tv/FunkerLive",
+            "avatar": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg"
+          }
+        ],
+        "type": "General",
+        "name_es": "TEAM MYKO",
+        "time_es": "2 horas",
+        "type_es": "General"
+      }
+    ]
   },
   "kick": {
     "drops": []
