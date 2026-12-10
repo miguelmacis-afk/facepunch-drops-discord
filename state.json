@@ -1,6 +1,6 @@
 {
   "event_title": "Twitch Rivals Team Battle VII",
-  "last_header_sent": "9/12/2026",
+  "last_header_sent": "10/12/2026",
   "twitch": {
     "drops": [
       {
@@ -70,7 +70,7 @@
         "type_es": "Exclusivo"
       },
       {
-        "id": "https://www.twitch.tv/ArosTv_",
+        "id": "https://www.twitch.tv/AdaM_zZ__",
         "name": "TEAM ALEXDIECI",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg",
@@ -78,7 +78,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/ArosTv_",
+            "url": "https://www.twitch.tv/AdaM_zZ__",
             "avatar": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg"
           }
         ],
@@ -88,7 +88,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/xkevv",
+        "id": "https://www.twitch.tv/BlueberryGabi",
         "name": "TEAM GEVAD1CH",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg",
@@ -96,7 +96,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/xkevv",
+            "url": "https://www.twitch.tv/BlueberryGabi",
             "avatar": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg"
           }
         ],
@@ -106,7 +106,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/crrr",
+        "id": "https://www.twitch.tv/Jozukai",
         "name": "TEAM OILRATS",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/locker.jpg",
@@ -114,7 +114,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/crrr",
+            "url": "https://www.twitch.tv/Jozukai",
             "avatar": "https://files.facepunch.com/lewis/2026/December/locker.jpg"
           }
         ],
@@ -124,7 +124,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/NicklasWkey",
+        "id": "https://www.twitch.tv/Skull_Sensei",
         "name": "TEAM ELMAMENE",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/backpack.jpg",
@@ -132,7 +132,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/NicklasWkey",
+            "url": "https://www.twitch.tv/Skull_Sensei",
             "avatar": "https://files.facepunch.com/lewis/2026/December/backpack.jpg"
           }
         ],
@@ -142,7 +142,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/winnie",
+        "id": "https://www.twitch.tv/ZA1N",
         "name": "TEAM PICCO",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg",
@@ -150,7 +150,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/winnie",
+            "url": "https://www.twitch.tv/ZA1N",
             "avatar": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg"
           }
         ],
@@ -160,7 +160,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/JDXL",
+        "id": "https://www.twitch.tv/Solutized",
         "name": "TEAM HJUNE",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/turret.jpg",
@@ -168,7 +168,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/JDXL",
+            "url": "https://www.twitch.tv/Solutized",
             "avatar": "https://files.facepunch.com/lewis/2026/December/turret.jpg"
           }
         ],
@@ -178,7 +178,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/Coma",
+        "id": "https://www.twitch.tv/Reworkd",
         "name": "TEAM SPINKY_R",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg",
@@ -186,7 +186,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/Coma",
+            "url": "https://www.twitch.tv/Reworkd",
             "avatar": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg"
           }
         ],
@@ -196,7 +196,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/IsLautaARG00",
+        "id": "https://www.twitch.tv/itrol_",
         "name": "TEAM S3KOX",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/python-1.jpg",
@@ -204,7 +204,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/IsLautaARG00",
+            "url": "https://www.twitch.tv/itrol_",
             "avatar": "https://files.facepunch.com/lewis/2026/December/python-1.jpg"
           }
         ],
@@ -214,7 +214,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/floquinhoxd",
+        "id": "https://www.twitch.tv/tchubi",
         "name": "TEAM JUNIN",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/sap.jpg",
@@ -222,7 +222,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/floquinhoxd",
+            "url": "https://www.twitch.tv/tchubi",
             "avatar": "https://files.facepunch.com/lewis/2026/December/sap.jpg"
           }
         ],
@@ -232,7 +232,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/vkamz",
+        "id": "https://www.twitch.tv/Kris_Siie",
         "name": "TEAM MYKO",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg",
@@ -240,7 +240,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/vkamz",
+            "url": "https://www.twitch.tv/Kris_Siie",
             "avatar": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg"
           }
         ],
