@@ -266,10 +266,15 @@ async function scrapePlatform(context, url) {
         const type = isGeneral || streamers.length === 0 ? 'General' : 'Exclusivo';
 
         const profileImage = type === 'General' ? defaultLogo : (firstAvatar || defaultLogo);
-        const dropLink = box.querySelector('a')?.href || '';
+
+        const platformPrefix = isKick ? 'kick' : 'twitch';
+        const streamerKey = streamers.length > 0
+          ? streamers.map(s => s.name.toLowerCase().trim()).sort().join('_')
+          : 'general';
+        const stableId = `${platformPrefix}_${streamerKey}_${name.toLowerCase().trim()}`;
 
         return {
-          id: dropLink || img || name,
+          id: stableId,
           name,
           time,
           img,
@@ -314,7 +319,10 @@ async function processAndSendDrops(platformName, currentDrops, previousDrops, co
   const previousIds = new Set(previousDrops.map(d => d.id));
   const newDrops = currentDrops.filter(d => !previousIds.has(d.id));
 
-  if (newDrops.length === 0) return previousDrops;
+  if (newDrops.length === 0) {
+    console.log(`✅ Sin drops nuevos en ${platformName}.`);
+    return previousDrops;
+  }
 
   console.log(`🚀 Enviando ${newDrops.length} nuevos drops de ${platformName} a Discord...`);
 
@@ -347,7 +355,11 @@ async function processAndSendDrops(platformName, currentDrops, previousDrops, co
     await delay(1500);
   }
 
-  return currentDrops;
+  const merged = [...previousDrops];
+  for (const d of newDrops) {
+    if (!previousIds.has(d.id)) merged.push(d);
+  }
+  return merged;
 }
 
 // ========================
@@ -393,6 +405,13 @@ async function processAndSendDrops(platformName, currentDrops, previousDrops, co
     image: '',
     time: ''
   };
+
+  if (!isPlaceholderTitle(embedHeader.title) && state.event_title && state.event_title !== embedHeader.title) {
+    console.log(`🆕 Nuevo evento detectado (${embedHeader.title}). Reiniciando historial de drops.`);
+    state.twitch.drops = [];
+    state.kick.drops = [];
+    state.last_header_sent = '';
+  }
 
   const dateDetails = processEventDates(embedHeader.time);
   const todayStr = new Date().toLocaleDateString('es-ES', { timeZone: 'Europe/Madrid' });
