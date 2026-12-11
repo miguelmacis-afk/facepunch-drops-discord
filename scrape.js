@@ -315,48 +315,11 @@ async function sendDiscordWebhook(payload) {
   }
 }
 
-async function processAndSendDrops(platformName, currentDrops, previousDrops, color) {
+// Solo guarda los drops en el estado local sin enviarlos a Discord
+function syncDropsState(currentDrops, previousDrops) {
   const previousIds = new Set(previousDrops.map(d => d.id));
-  const newDrops = currentDrops.filter(d => !previousIds.has(d.id));
-
-  if (newDrops.length === 0) {
-    console.log(`✅ Sin drops nuevos en ${platformName}.`);
-    return previousDrops;
-  }
-
-  console.log(`🚀 Enviando ${newDrops.length} nuevos drops de ${platformName} a Discord...`);
-
-  for (const drop of newDrops) {
-    const isExclusivo = drop.streamers.length > 0;
-    const translatedName = translateItemName(drop.name);
-
-    let title, description, url;
-
-    if (isExclusivo) {
-      title = `⭐ Drop Exclusivo`;
-      url = drop.streamers[0].url;
-      const strLinks = drop.streamers.map(s => `[${s.name}](${s.url})`).join(", ");
-      description = `🎁 **${translatedName}**\n⏱ ${drop.time_es || drop.time}\n🎮 ${strLinks}\n📺 Plataforma: ${platformName}`;
-    } else {
-      title = `🌍 Drop General`;
-      url = platformName === 'Kick' ? 'https://kick.com/categories/games/rust' : 'https://www.twitch.tv/directory/category/rust';
-      description = `🎁 **${translatedName}**\n⏱ ${drop.time_es || drop.time}\n🌍 Disponible en todos los canales participantes con drops.`;
-    }
-
-    const embedPayload = {
-      title,
-      url,
-      description,
-      color,
-      ...(drop.img ? { thumbnail: { url: drop.img } } : {})
-    };
-
-    await sendDiscordWebhook({ embeds: [embedPayload] });
-    await delay(1500);
-  }
-
   const merged = [...previousDrops];
-  for (const d of newDrops) {
+  for (const d of currentDrops) {
     if (!previousIds.has(d.id)) merged.push(d);
   }
   return merged;
@@ -407,7 +370,7 @@ async function processAndSendDrops(platformName, currentDrops, previousDrops, co
   };
 
   if (!isPlaceholderTitle(embedHeader.title) && state.event_title && state.event_title !== embedHeader.title) {
-    console.log(`🆕 Nuevo evento detectado (${embedHeader.title}). Reiniciando historial de drops.`);
+    console.log(`🆕 Nuevo evento detectado (${embedHeader.title}). Reiniciando historial.`);
     state.twitch.drops = [];
     state.kick.drops = [];
     state.last_header_sent = '';
@@ -437,11 +400,12 @@ async function processAndSendDrops(platformName, currentDrops, previousDrops, co
     console.log('ℹ️ Cabecera omitida (ya enviada hoy, título genérico o sin fechas válidas).');
   }
 
+  // Se sincronizan los drops en el estado, pero NO se envían a Discord
   if (twitchDropsCount > 0) {
-    state.twitch.drops = await processAndSendDrops('Twitch', twitchData.drops, state.twitch?.drops || [], COLORS.TWITCH);
+    state.twitch.drops = syncDropsState(twitchData.drops, state.twitch?.drops || []);
   }
   if (kickDropsCount > 0) {
-    state.kick.drops = await processAndSendDrops('Kick', kickData.drops, state.kick?.drops || [], COLORS.KICK);
+    state.kick.drops = syncDropsState(kickData.drops, state.kick?.drops || []);
   }
 
   if (!isPlaceholderTitle(embedHeader.title)) {
