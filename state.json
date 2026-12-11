@@ -70,7 +70,7 @@
         "type_es": "Exclusivo"
       },
       {
-        "id": "https://www.twitch.tv/kyborgtv",
+        "id": "https://www.twitch.tv/Morphiw0w",
         "name": "TEAM ALEXDIECI",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg",
@@ -78,7 +78,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/kyborgtv",
+            "url": "https://www.twitch.tv/Morphiw0w",
             "avatar": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg"
           }
         ],
@@ -88,7 +88,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/RenegadeOWx",
+        "id": "https://www.twitch.tv/ItzzSight",
         "name": "TEAM GEVAD1CH",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg",
@@ -96,7 +96,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/RenegadeOWx",
+            "url": "https://www.twitch.tv/ItzzSight",
             "avatar": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg"
           }
         ],
@@ -106,7 +106,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/crrr",
+        "id": "https://www.twitch.tv/BlizzardID",
         "name": "TEAM OILRATS",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/locker.jpg",
@@ -114,7 +114,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/crrr",
+            "url": "https://www.twitch.tv/BlizzardID",
             "avatar": "https://files.facepunch.com/lewis/2026/December/locker.jpg"
           }
         ],
@@ -124,7 +124,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/ElMamene",
+        "id": "https://www.twitch.tv/orionours",
         "name": "TEAM ELMAMENE",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/backpack.jpg",
@@ -132,7 +132,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/ElMamene",
+            "url": "https://www.twitch.tv/orionours",
             "avatar": "https://files.facepunch.com/lewis/2026/December/backpack.jpg"
           }
         ],
@@ -142,7 +142,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/mohr",
+        "id": "https://www.twitch.tv/ChinaSlime",
         "name": "TEAM PICCO",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg",
@@ -150,7 +150,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/mohr",
+            "url": "https://www.twitch.tv/ChinaSlime",
             "avatar": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg"
           }
         ],
@@ -160,7 +160,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/dapr",
+        "id": "https://www.twitch.tv/moons",
         "name": "TEAM HJUNE",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/turret.jpg",
@@ -168,7 +168,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/dapr",
+            "url": "https://www.twitch.tv/moons",
             "avatar": "https://files.facepunch.com/lewis/2026/December/turret.jpg"
           }
         ],
@@ -178,7 +178,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/ferb",
+        "id": "https://www.twitch.tv/lukasito",
         "name": "TEAM SPINKY_R",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg",
@@ -186,7 +186,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/ferb",
+            "url": "https://www.twitch.tv/lukasito",
             "avatar": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg"
           }
         ],
@@ -196,7 +196,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/El_Aguss04",
+        "id": "https://www.twitch.tv/gustavocsgoyt",
         "name": "TEAM S3KOX",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/python-1.jpg",
@@ -204,7 +204,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/El_Aguss04",
+            "url": "https://www.twitch.tv/gustavocsgoyt",
             "avatar": "https://files.facepunch.com/lewis/2026/December/python-1.jpg"
           }
         ],
@@ -214,7 +214,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/Binas",
+        "id": "https://www.twitch.tv/tchubi",
         "name": "TEAM JUNIN",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/sap.jpg",
@@ -222,7 +222,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/Binas",
+            "url": "https://www.twitch.tv/tchubi",
             "avatar": "https://files.facepunch.com/lewis/2026/December/sap.jpg"
           }
         ],
@@ -232,7 +232,7 @@
         "type_es": "General"
       },
       {
-        "id": "https://www.twitch.tv/FunjiRUST",
+        "id": "https://www.twitch.tv/kaminrust",
         "name": "TEAM MYKO",
         "time": "2 HOURS",
         "img": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg",
@@ -240,7 +240,7 @@
         "streamers": [
           {
             "name": "Streamer",
-            "url": "https://www.twitch.tv/FunjiRUST",
+            "url": "https://www.twitch.tv/kaminrust",
             "avatar": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg"
           }
         ],
