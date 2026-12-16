@@ -1,257 +1,156 @@
 {
-  "event_title": "Twitch Rivals Team Battle VII",
-  "last_header_sent": "13/12/2026",
+  "event_title": "Twitch Rustmas 2026",
+  "last_header_sent": "16/12/2026",
   "twitch": {
     "drops": [
       {
-        "id": "twitch_general_rustoria sulfur box",
-        "name": "RUSTORIA SULFUR BOX",
+        "id": "twitch_general_polar bear hammer",
+        "name": "POLAR BEAR HAMMER",
         "time": "1 HOUR",
-        "img": "https://files.facepunch.com/lewis/2026/December/wood-box.jpg",
+        "img": "https://files.facepunch.com/errn/2026/December/Polar-Bear-Hammer.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
         "streamers": [],
         "type": "General",
-        "name_es": "RUSTORIA SULFUR BOX",
+        "name_es": "POLAR BEAR HAMMER",
         "time_es": "1 hora",
         "type_es": "General"
       },
       {
-        "id": "twitch_general_rustoria ladder hatch",
-        "name": "RUSTORIA LADDER HATCH",
+        "id": "twitch_general_snowfall box",
+        "name": "SNOWFALL BOX",
         "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/hatch.jpg",
+        "img": "https://files.facepunch.com/errn/2026/December/Snowfall-Box.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
         "streamers": [],
         "type": "General",
-        "name_es": "RUSTORIA LADDER HATCH",
+        "name_es": "SNOWFALL BOX",
         "time_es": "2 horas",
         "type_es": "General"
       },
       {
-        "id": "twitch_general_twitch rivals rug",
-        "name": "TWITCH RIVALS RUG",
+        "id": "twitch_general_snowstorm door",
+        "name": "SNOWSTORM DOOR",
         "time": "3 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/rug.jpg",
+        "img": "https://files.facepunch.com/errn/2026/December/Snowstorm-Door.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
         "streamers": [],
         "type": "General",
-        "name_es": "TWITCH RIVALS RUG",
+        "name_es": "SNOWSTORM DOOR",
         "time_es": "3 horas",
         "type_es": "General"
       },
       {
-        "id": "twitch_general_twitch rivals python",
-        "name": "TWITCH RIVALS PYTHON",
+        "id": "twitch_general_snowy mp5",
+        "name": "SNOWY MP5",
         "time": "4 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/python-2.jpg",
+        "img": "https://files.facepunch.com/errn/2026/December/Snowy-MP5.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
         "streamers": [],
         "type": "General",
-        "name_es": "TWITCH RIVALS PYTHON",
+        "name_es": "SNOWY MP5",
         "time_es": "4 horas",
         "type_es": "General"
       },
       {
-        "id": "twitch_twitchrivals_twitch rivals broadcast mp5",
-        "name": "TWITCH RIVALS BROADCAST MP5",
-        "time": "1 HOUR",
-        "img": "https://files.facepunch.com/lewis/2026/December/mp5.jpg",
-        "profile_image": "https://static-cdn.jtvnw.net/jtv_user_pictures/393ba325-486c-40f9-ba97-eeba5b5746c6-profile_image-300x300.jpeg",
-        "streamers": [
-          {
-            "name": "TWITCHRIVALS",
-            "url": "https://www.twitch.tv/TwitchRivals",
-            "avatar": "https://static-cdn.jtvnw.net/jtv_user_pictures/393ba325-486c-40f9-ba97-eeba5b5746c6-profile_image-300x300.jpeg"
-          }
-        ],
-        "type": "Exclusivo",
-        "name_es": "TWITCH RIVALS BROADCAST MP5",
-        "time_es": "1 hora",
-        "type_es": "Exclusivo"
-      },
-      {
-        "id": "twitch_streamer_team alexdieci",
-        "name": "TEAM ALEXDIECI",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg",
+        "id": "twitch_general_christmas frozen garage door",
+        "name": "CHRISTMAS FROZEN GARAGE DOOR",
+        "time": "5 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Frozen-Garage-Door.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/AdaM_zZ__",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/rocket-launcher.jpg"
-          }
-        ],
+        "streamers": [],
         "type": "General",
-        "name_es": "TEAM ALEXDIECI",
-        "time_es": "2 horas",
+        "name_es": "CHRISTMAS FROZEN GARAGE DOOR",
+        "time_es": "5 horas",
         "type_es": "General"
       },
       {
-        "id": "twitch_streamer_team gevad1ch",
-        "name": "TEAM GEVAD1CH",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg",
+        "id": "twitch_general_snowman ar",
+        "name": "SNOWMAN AR",
+        "time": "6 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Snowman-AR.jpg",
         "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/JennaXL",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/bolt-rifle.jpg"
-          }
-        ],
+        "streamers": [],
         "type": "General",
-        "name_es": "TEAM GEVAD1CH",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team oilrats",
-        "name": "TEAM OILRATS",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/locker.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/crrr",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/locker.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM OILRATS",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team elmamene",
-        "name": "TEAM ELMAMENE",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/backpack.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/NanardBE",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/backpack.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM ELMAMENE",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team picco",
-        "name": "TEAM PICCO",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/Dakkiin",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/ak42-2.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM PICCO",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team hjune",
-        "name": "TEAM HJUNE",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/turret.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/moons",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/turret.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM HJUNE",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team spinky_r",
-        "name": "TEAM SPINKY_R",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/2thy",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/ak47-1.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM SPINKY_R",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team s3kox",
-        "name": "TEAM S3KOX",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/python-1.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/El_Aguss04",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/python-1.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM S3KOX",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team junin",
-        "name": "TEAM JUNIN",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/sap.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/Binas",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/sap.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM JUNIN",
-        "time_es": "2 horas",
-        "type_es": "General"
-      },
-      {
-        "id": "twitch_streamer_team myko",
-        "name": "TEAM MYKO",
-        "time": "2 HOURS",
-        "img": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg",
-        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/twitch.png",
-        "streamers": [
-          {
-            "name": "Streamer",
-            "url": "https://www.twitch.tv/Kris_Siie",
-            "avatar": "https://files.facepunch.com/lewis/2026/December/garage-door.jpg"
-          }
-        ],
-        "type": "General",
-        "name_es": "TEAM MYKO",
-        "time_es": "2 horas",
+        "name_es": "SNOWMAN AR",
+        "time_es": "6 horas",
         "type_es": "General"
       }
     ]
   },
   "kick": {
-    "drops": []
+    "drops": [
+      {
+        "id": "kick_general_christmas sleigh box",
+        "name": "CHRISTMAS SLEIGH BOX",
+        "time": "1 HOUR",
+        "img": "https://files.facepunch.com/errn/2026/December/Christmas-Sleigh-Box.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "CHRISTMAS SLEIGH BOX",
+        "time_es": "1 hora",
+        "type_es": "General"
+      },
+      {
+        "id": "kick_general_christmas cookie knife",
+        "name": "CHRISTMAS COOKIE KNIFE",
+        "time": "2 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Christmas-Cookie-Knife.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "CHRISTMAS COOKIE KNIFE",
+        "time_es": "2 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "kick_general_gingerbread furnace",
+        "name": "GINGERBREAD FURNACE",
+        "time": "3 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Gingerbread-Furnace.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "GINGERBREAD FURNACE",
+        "time_es": "3 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "kick_general_gift bed",
+        "name": "GIFT BED",
+        "time": "4 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Gift-Bed.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "GIFT BED",
+        "time_es": "4 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "kick_general_frosty gingerbread door",
+        "name": "FROSTY GINGERBREAD DOOR",
+        "time": "5 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Frosty-Gingerbread-Door.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "FROSTY GINGERBREAD DOOR",
+        "time_es": "5 horas",
+        "type_es": "General"
+      },
+      {
+        "id": "kick_general_gingerbread hmlmg",
+        "name": "GINGERBREAD HMLMG",
+        "time": "6 HOURS",
+        "img": "https://files.facepunch.com/errn/2026/December/Gingerbread-HMLMG.jpg",
+        "profile_image": "https://raw.githubusercontent.com/walkxcode/dashboard-icons/main/png/kick.png",
+        "streamers": [],
+        "type": "General",
+        "name_es": "GINGERBREAD HMLMG",
+        "time_es": "6 horas",
+        "type_es": "General"
+      }
+    ]
   }
 }
